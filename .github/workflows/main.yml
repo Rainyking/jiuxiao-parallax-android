@@ -18,6 +18,7 @@ jobs:
       - name: Build Debug APK
         working-directory: live-wallpaper-parallax
         run: |
+          sed -i 's/\r$//' gradlew
           chmod +x gradlew
           ./gradlew assembleDebug --console=plain
       - uses: actions/upload-artifact@v4
