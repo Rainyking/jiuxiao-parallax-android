@@ -1,0 +1,27 @@
+{
+  "backup_version": 1,
+  "exported_at": "2026-11-30T01:00:00+08:00",
+  "preferences_file": "parallax_prefs",
+  "entries": {
+    "depth_strength": 1.0,
+    "effect": "none",
+    "war_enabled": true,
+    "assets_version": 0,
+    "layer_background_path": null,
+    "layer_glow_path": null,
+    "layer_foreground_path": null,
+    "world_tower_floor": 1,
+    "world_tower_kills": 0,
+    "world_spirit_stones": 120,
+    "world_lead_cultivation": 0.0,
+    "world_lead_realm": 1,
+    "world_lead_mount": 1,
+    "world_lead_wings": true
+  },
+  "runtime_world_defaults": {
+    "active_y_range": "17% - 74% of screen height",
+    "realms": ["煉氣", "築基", "金丹", "元嬰", "化神"],
+    "art_styles": ["青蓮劍訣", "太虛御氣訣", "九轉煉體功"],
+    "mounts": ["步虛", "踏雲白鶴", "烈焰赤兔", "玄水麒麟"]
+  }
+}
